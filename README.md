@@ -23,7 +23,7 @@ I'm passionate about exploring emerging cloud technologies and innovative archit
 
 Interested in **Licht** or want to collaborate? Feel free to reach out!
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-blue?logo=github)](https://github.com/silasschroeder)
+silasschr04@gmail.com, [![GitHub](https://img.shields.io/badge/GitHub-Profile-blue?logo=github)](https://github.com/silasschroeder)
 
 
 <!--
